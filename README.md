@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `ADAUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `104` months
-- **Total Candles:** `4,526,996` 1-minute candles
-- **Historical Range:** `2018-04-17 04:02:00` to `2026-11-28 23:59:00` (UTC)
+- **Total Months:** `105` months
+- **Total Candles:** `4,534,196` 1-minute candles
+- **Historical Range:** `2018-04-17 04:02:00` to `2026-12-05 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
@@ -33,7 +33,7 @@ Load any month directly from GitHub's raw CDN without cloning the repository:
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/parshant231234-eng/ADAUSDT-Historical-Data/main/1m/2026/11/ADAUSDT_1m_2026-11.csv"
+url = "https://raw.githubusercontent.com/parshant231234-eng/ADAUSDT-Historical-Data/main/1m/2026/12/ADAUSDT_1m_2026-12.csv"
 df = pd.read_csv(url)
 print(df.head())
 ```
